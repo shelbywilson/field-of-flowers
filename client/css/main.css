@@ -43,10 +43,6 @@ a:hover {
 svg {
     overflow: visible;
 }
-svg .leaf {
-    opacity: 0.8;
-    fill: var(--stem);
-}
 svg .sort-path-display {
     fill: none;
     stroke-width: 2;
